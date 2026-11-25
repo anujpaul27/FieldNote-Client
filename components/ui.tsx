@@ -18,7 +18,7 @@ export function Brand() {
         <path d="M33.5 8.9v6.6m3.3-3.3h-6.6"/>
       </g>
     </svg>
-    <span>Fieldnote<span className="brand-period">.</span></span>
+    <span>Fieldnote<span className="brand-period font-bold ">.</span></span>
   </span>;
 }
 
